@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hüküm Pusulası | Dijital Referans Kütüphanesi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --library-blue: #0f172a; --paper-white: #f8fafc; --accent-gold: #94a3b8; }
+        body { background-color: var(--library-blue); color: var(--paper-white); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .library-card { background: rgba(30, 41, 59, 0.5); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 4px; }
+        .seal-official { border: 2px solid #ef4444; color: #ef4444; padding: 8px 16px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; position: relative; }
+        .seal-official::after { content: 'RESMİ GÖRÜŞ'; position: absolute; bottom: -15px; right: 0; font-size: 8px; opacity: 0.6; }
+        .sened-line { border-left: 1px solid #334155; position: relative; padding-left: 24px; }
+        .sened-node::before { content: ''; position: absolute; left: -4px; top: 10px; width: 8px; height: 8px; background: #334155; border-radius: 50%; }
+        .search-bar { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 12px 20px; width: 100%; border-radius: 30px; color: white; outline: none; transition: 0.3s; }
+        .search-bar:focus { background: rgba(255,255,255,0.1); border-color: #3b82f6; }
+    </style>
+</head>
+<body class="p-6 md:p-16">
+
+    <div class="max-w-5xl mx-auto">
+        <header class="mb-20 text-center">
+            <h1 class="serif text-5xl mb-4 tracking-tight">Hüküm Pusulası</h1>
+            <p class="text-slate-400 uppercase tracking-[0.4em] text-[10px] mb-8">Dijital İslami İlimler ve Referans Kütüphanesi</p>
+            
+            <div class="max-w-2xl mx-auto relative">
+                <input type="text" placeholder="Fıkhi bir konu veya hadis arayın..." class="search-bar">
+                <span class="absolute right-6 top-3 text-slate-500 italic text-sm">AI Arama</span>
+            </div>
+        </header>
+
+        <main class="library-card p-8 md:p-12">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12">
+                
+                <div class="flex-1">
+                    <nav class="flex gap-4 text-[10px] font-bold text-slate-500 uppercase mb-6 tracking-widest">
+                        <span>Fıkıh</span> / <span>Modern Meseleler</span> / <span>Ekonomi</span>
+                    </nav>
+
+                    <h2 class="serif text-4xl mb-6 text-white leading-tight">Kripto Paraların <br>Hanefi Mezhebi Açısından Hükmü</h2>
+                    
+                    <div class="space-y-8 mt-10">
+                        <section>
+                            <h3 class="text-xs font-bold text-slate-500 uppercase mb-3">Teknik Gerekçe (İllet)</h3>
+                            <p class="text-slate-300 text-lg leading-relaxed italic">
+                                "Kripto varlıkların örfi meşruiyetinin (teammül) henüz yerleşmemesi ve merkeziyetsiz yapısının mülkiyet hukukundaki belirsizliği..."
+                            </p>
+                        </section>
+
+                        <section class="pt-8 border-t border-white/5">
+                            <h3 class="text-xs font-bold text-slate-500 uppercase mb-3">Kütüphane Notu</h3>
+                            <div class="text-slate-400 text-sm leading-7">
+                                Bu hüküm, klasik dönem Hanefi usulü uyarınca 'mübadele vasfı' üzerinden değerlendirilmiştir. Güncel kurumsal fetvalarla karşılaştırılması tavsiye edilir.
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-80">
+                    <div class="mb-12 flex justify-center md:justify-end">
+                        <div class="seal-official">
+                            Caiz Değil / Mevkuf
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-6 rounded-lg">
+                        <h4 class="text-[10px] font-bold text-slate-500 uppercase mb-6">Hadis Referans & Sened</h4>
+                        <div class="sened-line space-y-6">
+                            <div class="sened-node relative">
+                                <span class="block text-xs font-bold text-blue-400">Müslim, Müsakat, 81</span>
+                                <span class="text-[9px] text-slate-500">Katalog No: #MS-81</span>
+                            </div>
+                            <div class="sened-node relative text-sm text-slate-300 italic">Yahya b. Yahya</div>
+                            <div class="sened-node relative text-sm text-slate-300 italic">Ebü’l-Mütevekkil</div>
+                            <div class="sened-node relative">
+                                <span class="text-sm font-bold text-white">Ebû Saîd el-Hudrî</span>
+                                <span class="block text-[8px] text-slate-500 uppercase">Sahabe Nesli</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 bg-slate-900/30 rounded text-center border border-white/5">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-2">Rüya Analizörü</p>
+                <span class="text-xs italic text-slate-400">Klasik kaynaklarla rüya tabiri.</span>
+            </div>
+            <div class="p-6 bg-slate-900/30 rounded text-center border border-white/5">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-2">Ravi Laboratuvarı</p>
+                <span class="text-xs italic text-slate-400">Tıklanabilir ravi kartları.</span>
+            </div>
+            <div class="p-6 bg-slate-900/30 rounded text-center border border-white/5">
+                <p class="text-[10px] text-slate-500 uppercase font-bold mb-2">Reddiye Bölümü</p>
+                <span class="text-xs italic text-slate-400">Modern iddialara ilmi cevaplar.</span>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
